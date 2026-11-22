@@ -15,6 +15,14 @@
 
 ---
 
+## 💼 Experience
+- Build full-stack web applications with a focus on clean architecture and reliable user experiences
+- Develop RESTful APIs and backend services using Python, Django and Node.js
+- Create responsive mobile applications with Flutter and Dart
+- Work across the full development lifecycle, from planning and implementation to testing and deployment
+
+---
+
 <table align="left">
   <tr>
     <td>
@@ -55,7 +63,9 @@
 
 ---
 
-## 🤝 Let’s Connect
+## 📬 Contact
+
+I’m always happy to connect about software development, freelance work, and collaboration opportunities.
 
 <p align="left">
   <a href="mailto:okothbarack90@gmail.com">
@@ -71,6 +81,10 @@
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
   </a>
 </p>
+
+## 🚀 Let’s Build Something
+
+Have an idea for a web app, mobile application, or API? Feel free to reach out. I’m open to meaningful collaborations, freelance projects, and opportunities to build useful products.
 
 ---
 
