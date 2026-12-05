@@ -85,7 +85,7 @@ I’m always happy to connect about software development, freelance work, and co
   <a href="https://x.com/Nikolai_Rez">
     <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=twitter&logoColor=white"/>
   </a>
-  <a href="https://www.instagram.com/rez.roxie/">
+  <a href="https://www.instagram.com/nb_rez/">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
   </a>
 </p>
